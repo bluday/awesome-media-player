@@ -33,9 +33,7 @@ public sealed partial class App : Application
     /// </param>
     protected override void OnLaunched(LaunchActivatedEventArgs e)
     {
-        var mainWindow = _rootServiceProvider.GetRequiredService<MainWindow>();
-
-        mainWindow.Activate();
+        _rootServiceProvider.GetRequiredService<MainWindow>().Activate();
     }
     #endregion
 }
